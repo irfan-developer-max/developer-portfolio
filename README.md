@@ -27,9 +27,9 @@ Welcome to my GitHub profile! I'm a passionate full-stack developer who loves cr
 
 Here are a few of my live projects. Feel free to explore:
 
-- 🔗 [Snap URL Shortener](https://snap-url-7tho.onrender.com)  
-- 🔗 [Demo Project](https://123irf.github.io/demo/)  
-- 🔗 [Front-End Showcase](https://123irf.github.io/front-end/)  
+- 🔗 [Jewellory ERP ](https://jewellary-erp-api.vercel.app/login)  
+- 🔗 [Ecommerce-B2B](https://befach.com)  
+- 🔗 [Staffing & Manpower Solutions Platform](https://staffing-app-nine.vercel.app/)  
 
 ---
 
